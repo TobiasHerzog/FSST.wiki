@@ -50,7 +50,7 @@ class test
  
 int main() 
  { 
-     list <test> liste(5); 
+     list <test> liste(5); //Template of included library
      list <test>::iterator iter; 
      test t1(77); 
      test t2(99); 
