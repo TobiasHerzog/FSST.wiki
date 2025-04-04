@@ -70,10 +70,8 @@ int main()
      } 
      cout << endl; 
       
-    liste.erase(liste.begin());ä 
-      
-70 
- 
+    liste.erase(liste.begin());
+  
     for(iter = liste.begin(); iter != liste.end(); iter++) 
      { 
          cout << iter->getWert() << endl; 
