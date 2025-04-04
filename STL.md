@@ -79,7 +79,7 @@ int main()
       
     return 0; 
  } 
- 
+ ```
 ### Ausgabe: 
 99  //erste Schleife 
 77 
@@ -97,4 +97,3 @@ int main()
 123 
 123 
 99
-```
