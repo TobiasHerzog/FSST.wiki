@@ -16,5 +16,6 @@ Assoziative Container (Baumstruktur, Zugriff über Schlüssel):
 - Bitsets (zur Manipulation von Bits)
 Konzept: Container (z.B. Liste) stellen Iteratoren (abstrakte Zeiger) zu Verfügung und die Algorithmen
 (z.B. suchen) benutzen diese
+
 Konzept: Container (z.B. Liste) stellen Iteratoren (abstrakte Zeiger) zur Verfügung und die Algorithmen (z.B. suchen) benutzen diese.
 
