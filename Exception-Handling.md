@@ -4,7 +4,7 @@ Durch einen Ausnahmezustand im Programm können Exceptiones ausgelöst werden, w
 
 `catch:` <b>catch</b> wird genutzt um beim Auftreten einer Exceptiones zentralisiert auf diese reagieren
 
-`throw:` mit <b>throw</b> wird innerhalb einer Funktion eine Exceptiones ausgelöst, auf die ein passender Exception-Handler reagiert.
+`throw:` mit <b>throw</b> wird innerhalb einer Funktion eine Exceptiones ausgelöst, auf die ein passender Exception-Handler reagiert.#1089382
 
 ```c++
 //bad_alloc standard exception 
