@@ -3,13 +3,10 @@ Softwareumgebung.
   
 #### Vorteile: 
 
-• Zeitersparnis 
-
-• Fehlerfreiheit 
-
-• Gemeinsame Kommunikationsgrundlage
- 
-• Sauberes OO-Design 
+<p>• Zeitersparnis <br>
+• Fehlerfreiheit <br>
+• Gemeinsame Kommunikationsgrundlage <br>
+• Sauberes OO-Design <br>
 
 Durch das Erlernen von Design Patterns wird man mit der Zeit auch ein besseres Verständnis für 
 Objekt-Orientiertes-Design erhalten.
