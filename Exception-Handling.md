@@ -1,10 +1,10 @@
 Durch einen Ausnahmezustand im Programm können Exceptiones ausgelöst werden, welcher an einer zentralisierten Stelle abgefangen und behandelt werden können.
 
-`try:` try leitet einen Block ein, welcher den Risiko behafteten Code umschließt.
+`try:` <b>try</b> leitet einen Block ein, welcher den Risiko behafteten Code umschließt.
 
-`catch:` catch wird genutzt um beim Auftreten einer Exceptiones zentralisiert auf diese reagieren
+`catch:` <b>catch</b> wird genutzt um beim Auftreten einer Exceptiones zentralisiert auf diese reagieren
 
-`throw:` mit throw wird innerhalb einer Funktion eine Exceptiones ausgelöst, auf die ein passender Exception-Handler reagiert.
+`throw:` mit <b>throw</b> wird innerhalb einer Funktion eine Exceptiones ausgelöst, auf die ein passender Exception-Handler reagiert.
 
 ```c++
 //bad_alloc standard exception 
