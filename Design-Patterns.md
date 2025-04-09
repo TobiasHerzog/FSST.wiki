@@ -24,3 +24,10 @@ von solchen Zustandsänderungen benachrichtigt werden müssen. Man bezeichnet di
 Objekte als Observer und das zu beobachtende Objekt als Subject. 
 
 ![image](https://github.com/user-attachments/assets/057ece24-d324-4cac-b771-cdc75224352a)
+
+### Model View Controller (MVC):
+Das Model-View-Controller-Entwurfsmuster ist eines der gebräuchlichsten Muster zur Strukturierung 
+von Strukturen. Es ermöglicht eine weitgehende Trennung von Datenmodellen und dessen 
+graphischen Repräsentationen.
+
+![image](https://github.com/user-attachments/assets/379e0ab7-0901-4f68-a54b-3f740c8d58ae)
