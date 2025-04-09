@@ -26,7 +26,4 @@ kann es vorkommen, dass es andere Objekte gibt, die von diesem einen Objekt abh�
 von solchen Zustandsänderungen benachrichtigt werden müssen. Man bezeichnet diese abhängigen 
 Objekte als Observer und das zu beobachtende Objekt als Subject. 
 
-Das Model-View-Controller-Entwurfsmuster ist eines der gebräuchlichsten Muster zur Strukturierung 
-von Strukturen. Es ermöglicht eine weitgehende Trennung von Datenmodellen und dessen 
-graphischen Repräsentationen. 
-Präsentation 
+![image](https://github.com/user-attachments/assets/057ece24-d324-4cac-b771-cdc75224352a)
