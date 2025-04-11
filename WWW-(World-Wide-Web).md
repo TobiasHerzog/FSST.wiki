@@ -30,12 +30,12 @@
 ![image](https://github.com/user-attachments/assets/114c4779-b1b6-4a75-9bcf-a9d127a02764)
 ```html
 <html> 
-<head> 
-<title> Titel der Seite </title> 
-</head> 
-<body> 
-<p> Dieser Text wird angezeigt </p> 
-</body> 
+    <head> 
+          <title> Titel der Seite </title> 
+    </head> 
+     <body> 
+          <p> Dieser Text wird angezeigt </p> 
+     </body> 
 </html> 
 ```
 Für mehr: siehe html.net oder ChatGPT 
