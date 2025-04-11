@@ -33,9 +33,9 @@
     <head> 
           <title> Titel der Seite </title> 
     </head> 
-     <body> 
+    <body> 
           <p> Dieser Text wird angezeigt </p> 
-     </body> 
+    </body> 
 </html> 
 ```
 Für mehr: siehe html.net oder ChatGPT 
