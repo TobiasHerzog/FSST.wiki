@@ -41,6 +41,6 @@
     </body> 
 </html> 
 ```
-Für mehr: siehe html.net oder ChatGPT 
+
 
 
