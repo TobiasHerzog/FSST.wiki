@@ -10,8 +10,6 @@
 
 #### HTML – Hypertext Markup Language
 - Spezifikation einer Auszeichnungssprache für Webdokumente  
-- Beschreibt die logischen Zusammenhänge eines textorientierten Dokuments (Überschriften, Absätze, Listen…)  
-- Die enthaltenen Elemente sind hierarchisch gegliedert
 
 ---
 
@@ -26,6 +24,11 @@
 - HTML  
 - Apache  
 - MS – IIS (Internet Information Server)
+
+#### HTML
+- Beschreibt die logischen Zusammenhänge eines textorientierten Dokuments (Überschriften, Absätze, Listen…)  
+- Die enthaltenen Elemente sind hierarchisch gegliedert
+
 
 ![image](https://github.com/user-attachments/assets/114c4779-b1b6-4a75-9bcf-a9d127a02764)
 ```html
