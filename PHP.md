@@ -27,6 +27,7 @@ eine HTML eingbettete serverseitige Skriptsprache
 ```
 
 ´´´ html
+<html>
 <?php
 
 $con = mysqli_connect("localhost", "root","", "db01");
@@ -38,4 +39,5 @@ while($row = myspli_fetch_array($res))
 }
 mysqli_close($con);
 
+</html>
 ´´´ html
