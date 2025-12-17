@@ -23,6 +23,11 @@ eine HTML eingbettete serverseitige Skriptsprache
  ?>
 
 </body>
+</html>
+```
+```html
+
+<html>
 
 <?php
 
@@ -34,6 +39,7 @@ while($row = myspli_fetch_array($res))
   echo $echo $row["Nachname"];
 }
 mysqli_close($con);
+</html>
 
 ```
-</html>
+
