@@ -26,7 +26,7 @@ eine HTML eingbettete serverseitige Skriptsprache
 </html>
 ```
 
-´´´ html
+´´´html
 <html>
 <?php
 
@@ -40,4 +40,4 @@ while($row = myspli_fetch_array($res))
 mysqli_close($con);
 
 </html>
-´´´ html
+´´´html
